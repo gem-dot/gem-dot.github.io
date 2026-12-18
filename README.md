@@ -6,7 +6,7 @@
 
 [![Input, person tracking and pose estimation](assets/snow.jpg)](https://gem-dot.github.io/snow.html)
 
-[Jump to a turn](https://gem-dot.github.io/snow.html) · [Watch the coaching session](assets/session.mp4) · [Inspect a reply](assets/reply.png) · [View retrieval sources](assets/teaching.png)
+[GitHub demo repository](https://github.com/gem-dot/ai4snow-demo) · [Jump to a turn](https://gem-dot.github.io/snow.html) · [Watch the coaching session](assets/session.mp4) · [Inspect a reply](assets/reply.png) · [View retrieval sources](assets/teaching.png)
 
 A request for video analysis starts a vision job. The rider can revisit saved turns and ask follow-up questions. General coaching questions can go directly to the teaching materials.
 

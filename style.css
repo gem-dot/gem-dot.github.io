@@ -50,3 +50,10 @@ li{margin:7px 0}
 @media(max-width:920px){.layout{grid-template-columns:195px minmax(0,1fr);gap:35px}.photo{width:185px}.entry{grid-template-columns:150px 1fr;gap:16px}}
 @media(max-width:740px){nav,.layout,footer,.detail{padding-left:20px;padding-right:20px}nav{height:52px;gap:15px;font-size:14px}nav a:first-child{font-size:18px}nav a:nth-child(2){display:none}.layout{display:block;margin-top:26px}aside{position:static;display:grid;grid-template-columns:32% 1fr;gap:0 18px;margin-bottom:29px;align-items:center;font-size:13px;line-height:1.42}.photo{width:100%;aspect-ratio:.82}h1{font-size:27px;margin:0 0 4px}aside b{font-size:14px}aside p{margin:5px 0}.contact{grid-column:1/-1;display:flex;gap:7px 16px;flex-wrap:wrap;margin-top:15px}.contact a{gap:5px}h2{font-size:23px}.news{grid-template-columns:70px 1fr;gap:10px 6px}.entry{display:block}.entry img{height:145px;width:100%;margin:0 auto 16px}.entry .film img{height:auto}.detail h1{font-size:26px}.detail{margin-top:28px}section{margin-bottom:28px} .detail ol{padding-left:22px}}
 @media(max-width:385px){nav{gap:11px;font-size:13px}nav a:first-child{font-size:16px}.contact{font-size:12px}.contact svg{width:13px}}
+#community h3{display:flex;flex-wrap:wrap;align-items:baseline;gap:3px 12px;margin-bottom:5px}
+#community h3 span{font-size:14px;font-weight:400}
+.roles{list-style:none;display:flex;flex-wrap:wrap;gap:3px 20px;margin:0 0 19px;padding:0;font-size:15px}
+.roles li{margin:0}
+#community p{margin-bottom:7px}
+@media(max-width:560px){.roles{flex-direction:column;gap:1px}}
+@media(max-width:440px){nav{flex-wrap:wrap;height:auto;justify-content:space-between;gap:7px;padding-block:10px}nav a:first-child{flex-basis:100%;font-size:18px}}

@@ -1,4 +1,4 @@
-# Huanbo Xu · Robotics and embodied intelligence
+# Bill Xu · Robotics and embodied intelligence
 
 [Academic homepage](https://gem-dot.github.io/) · [CV](Huanbo-Xu-CV.pdf) · [GitHub profile](https://github.com/gem-dot)
 
